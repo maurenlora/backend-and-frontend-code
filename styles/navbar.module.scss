@@ -1,0 +1,170 @@
+.navbar {
+  width: 100%;
+
+  background: #172033;
+  color: #ffffff;
+
+  box-shadow:
+    0 4px 14px rgba(15, 23, 42, 0.14);
+}
+
+.navbar-container {
+  max-width: 1400px;
+  min-height: 68px;
+
+  margin: 0 auto;
+  padding: 0 32px;
+
+  display: flex;
+  align-items: center;
+  gap: 36px;
+}
+
+.brand {
+  flex-shrink: 0;
+
+  color: #ffffff;
+  text-decoration: none;
+
+  font-size: 19px;
+  font-weight: 700;
+
+  white-space: nowrap;
+}
+
+.nav-links {
+  flex: 1;
+
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav-links a {
+  color: #dbe2ea;
+  text-decoration: none;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  transition:
+    color 0.2s ease,
+    opacity 0.2s ease;
+
+  &:hover {
+    color: #ffffff;
+  }
+}
+
+.nav-link-cart {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cart-icon {
+  font-size: 16px;
+}
+
+.user-menu {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  padding-left: 22px;
+
+  border-left: 1px solid
+    rgba(255, 255, 255, 0.16);
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.user-name {
+  color: #ffffff;
+
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.user-role {
+  color: #aeb8c7;
+
+  font-size: 11px;
+  font-weight: 600;
+
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.logout-button {
+  padding: 9px 14px;
+
+  border: 1px solid
+    rgba(255, 255, 255, 0.24);
+
+  border-radius: 8px;
+
+  background: transparent;
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.08);
+
+    border-color:
+      rgba(255, 255, 255, 0.4);
+  }
+}
+
+@media (max-width: 900px) {
+
+  .navbar-container {
+    gap: 20px;
+    padding: 0 20px;
+  }
+
+  .nav-links {
+    gap: 16px;
+  }
+
+  .user-info {
+    display: none;
+  }
+
+}
+
+@media (max-width: 650px) {
+
+  .navbar-container {
+    flex-wrap: wrap;
+    padding: 14px 20px;
+  }
+
+  .nav-links {
+    order: 3;
+    flex-basis: 100%;
+
+    justify-content: center;
+    padding-top: 8px;
+  }
+
+  .user-menu {
+    margin-left: auto;
+    padding-left: 0;
+    border-left: none;
+  }
+
+}

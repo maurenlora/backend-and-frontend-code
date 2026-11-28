@@ -1,0 +1,160 @@
+.registro-page {
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 32px 48px;
+
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(148, 163, 184, 0.20),
+      transparent 32%
+    ),
+    radial-gradient(
+      circle at bottom right,
+      rgba(100, 116, 139, 0.12),
+      transparent 30%
+    ),
+    #e9edf3;
+}
+
+.registro-card {
+  width: 100%;
+  max-width: 480px;
+
+  padding: 36px;
+
+  background: #ffffff;
+
+  border: 1px solid #dce2e9;
+  border-radius: 18px;
+
+  box-shadow:
+    0 14px 36px rgba(30, 41, 59, 0.10);
+}
+
+.registro-header {
+  margin-bottom: 28px;
+  text-align: center;
+
+  .eyebrow {
+    display: block;
+    margin-bottom: 8px;
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+  }
+
+  h1 {
+    margin: 0 0 8px;
+    font-size: 30px;
+  }
+
+  p {
+    margin: 0;
+    color: #6b7280;
+  }
+}
+
+.registro-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+
+  label {
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  input {
+    padding: 12px 14px;
+
+    border: 1px solid #d1d8e0;
+    border-radius: 9px;
+
+    background: #f8fafc;
+
+    font-size: 14px;
+
+    &:focus {
+      outline: none;
+      border-color: #172033;
+      background: #ffffff;
+    }
+  }
+
+  small {
+    color: #b91c1c;
+    font-size: 12px;
+  }
+}
+
+.error-message,
+.success-message {
+  padding: 12px 14px;
+  border-radius: 9px;
+  font-size: 13px;
+}
+
+.error-message {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+}
+
+.success-message {
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  color: #047857;
+}
+
+.registro-form button {
+  margin-top: 4px;
+
+  padding: 13px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: #172033;
+  color: #ffffff;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+}
+
+.login-link {
+  margin-top: 24px;
+
+  text-align: center;
+
+  color: #6b7280;
+
+  font-size: 13px;
+
+  a {
+    margin-left: 4px;
+
+    color: #172033;
+
+    font-weight: 600;
+    text-decoration: none;
+  }
+}
